@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Computer - Peace Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <section class="win98-window main-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/computer.png" alt="">My Computer</span>
+        <div class="title-controls"><span>_</span><span>□</span><span>X</span></div>
+      </header>
+      <nav class="nav-tabs">
+        <a href="index.html">HOMEPAGE</a>
+        <a href="catalog.html">BOOK CATALOG</a>
+        <a href="service.html">SERVICE - SIGN IN</a>
+      </nav>
+      <div class="address-bar">
+        <span>Address:</span>
+        <div class="win98-sunken address-input">C:\Peace_Library\</div>
+      </div>
+      <main class="window-body">
+        <div class="computer-shortcuts">
+          <a class="app-shortcut" href="index.html">
+            <img src="img/peace-library.png" alt="">
+            <strong>Peace Library</strong>
+            <span>Library homepage</span>
+          </a>
+          <a class="app-shortcut" href="catalog.html">
+            <img src="img/document.png" alt="">
+            <strong>Book Collection</strong>
+            <span>Browse the catalog</span>
+          </a>
+          <a class="app-shortcut" href="service.html">
+            <img src="img/computer.png" alt="">
+            <strong>Member Services</strong>
+            <span>Register or borrow</span>
+          </a>
+          <a class="app-shortcut" href="browser.html">
+            <img src="img/internet.png" alt="">
+            <strong>Internet Explorer</strong>
+            <span>Browse the web</span>
+          </a>
+        </div>
+      </main>
+      <footer class="status-bar">
+        <span>5 Objects</span>
+        <span>Peace Library System</span>
+      </footer>
+    </section>
+  </div>
+
+  <a class="clippy-assistant" href="clippy.html" aria-label="Open Clippy assistant">
+    <img src="clippy.jpe" alt="Clippy Assistant">
+  </a>
+
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">My Computer</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+  <script src="window-controls.js"></script>
+</body>
+</html>

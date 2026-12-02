@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace Library - Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 4 Desktop Icons -->
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <!-- Main Window -->
+    <div class="win98-window main-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/peace-library.png" alt="">Peace_Library - Home.exe</span>
+        <div class="title-controls">
+          <span>_</span><span>□</span><span>X</span>
+        </div>
+      </header>
+
+      <nav class="nav-tabs">
+        <a href="index.html" class="active">HOMEPAGE</a>
+        <a href="catalog.html">BOOK CATALOG</a>
+        <a href="service.html">SERVICE - SIGN IN</a>
+      </nav>
+
+      <main class="window-body">
+        <div class="hero-library">
+          <h1>Welcome</h1>
+          <p>
+            Welcome to the nostalgic new world of <strong>Peace Library</strong>, where you can 
+            read without any disturbance. Find hundreds of printed books and digital archives 
+            for your literacy and lifelong learning. Click below to start exploring and enjoy!
+          </p>
+          <div class="hero-actions">
+            <a href="catalog.html" class="win98-btn">Explore Library</a>
+            <a href="service.html" class="win98-btn">Log in</a>
+          </div>
+        </div>
+      </main>
+
+      <footer class="status-bar">
+        <span>Status: <strong>Ready</strong></span>
+        <span>Operating Hours: <strong>07:00 - 23:00 WIB</strong></span>
+      </footer>
+    </div>
+
+  <!-- Clippy Assistant -->
+  <a class="clippy-assistant" href="clippy.html" aria-label="Open Clippy assistant">
+    <img src="clippy.jpe" alt="Clippy Assistant">
+  </a>
+
+    <!-- Pop-up Announcement Window -->
+    <div class="win98-window popup-window">
+      <div class="title-bar">
+        <span><img class="titlebar-icon" src="img/document.png" alt="">Announcement</span>
+        <div class="title-controls"><span>X</span></div>
+      </div>
+      <div class="popup-content">
+        <img src="img/message.png" alt="Message Icon">
+        <div>
+          <p>Schedule of the giveaway of Legendary Novels:<br><strong>From 25 December - 1 January</strong></p>
+          <br>
+          <a href="catalog.html" class="win98-btn">OK</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Taskbar -->
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">Peace_Library - Home.exe</div>
+      <div class="task-tab">Giveaway_Announcement.txt</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+
+  <script src="window-controls.js"></script>
+</body>
+</html>

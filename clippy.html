@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clippy Assistant - Peace Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <section class="win98-window main-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/clippy2.png" alt="">Clippy Assistant</span>
+        <div class="title-controls"><span>_</span><span>□</span><span>X</span></div>
+      </header>
+      <nav class="nav-tabs">
+        <a href="index.html">HOMEPAGE</a>
+        <a href="catalog.html">BOOK CATALOG</a>
+        <a href="service.html">SERVICE - SIGN IN</a>
+      </nav>
+      <main class="window-body">
+        <section class="clippy-app-panel">
+          <img src="clippy.jpe" alt="Clippy, the Peace Library assistant">
+          <div>
+            <h1>Hi! I'm Clippy.</h1>
+            <p>I can help you find a book, register for a library card, or browse the web. Choose a shortcut to get started.</p>
+            <div class="clippy-app-actions">
+              <a href="catalog.html" class="win98-btn">Find a Book</a>
+              <a href="service.html" class="win98-btn">Member Services</a>
+              <a href="browser.html" class="win98-btn">Browse Internet</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="status-bar">
+        <span>Status: <strong>Ready to help</strong></span>
+        <span>Clippy Art V2</span>
+      </footer>
+    </section>
+  </div>
+
+  <a class="clippy-assistant" href="clippy.html" aria-label="Clippy assistant">
+    <img src="clippy.jpe" alt="Clippy Assistant">
+  </a>
+
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">Clippy Assistant</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+  <script src="window-controls.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internet Explorer - Peace Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <section class="win98-window main-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/internet.png" alt="">Internet Explorer</span>
+        <div class="title-controls"><span>_</span><span>□</span><span>X</span></div>
+      </header>
+      <nav class="nav-tabs">
+        <a href="index.html">HOMEPAGE</a>
+        <a href="catalog.html">BOOK CATALOG</a>
+        <a href="service.html">SERVICE - SIGN IN</a>
+      </nav>
+      <main class="window-body browser-body">
+        <div class="browser-toolbar">
+          <label for="internet-address">Address</label>
+          <form class="browser-form" id="internet-form" action="https://www.google.com/search" method="get" target="_blank">
+            <input id="internet-address" name="q" type="text" placeholder="Search the web or enter a website address" autocomplete="url" required>
+            <button type="submit" class="win98-btn">Go</button>
+          </form>
+        </div>
+        <section class="browser-landing">
+          <h1>Browse the Internet</h1>
+          <p>Enter a website address to visit it, or type a phrase to search the web.</p>
+          <p>Your page or search results will open in a new browser tab.</p>
+          <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="win98-btn">Open Google</a>
+        </section>
+      </main>
+      <footer class="status-bar">
+        <span>Status: <strong>Ready</strong></span>
+        <span>Internet Explorer</span>
+      </footer>
+    </section>
+  </div>
+
+  <a class="clippy-assistant" href="clippy.html" aria-label="Open Clippy assistant">
+    <img src="img/clippy2.png" alt="Clippy Assistant">
+  </a>
+
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">Internet Explorer</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+  <script src="window-controls.js"></script>
+  <script src="browser-app.js"></script>
+</body>
+</html>

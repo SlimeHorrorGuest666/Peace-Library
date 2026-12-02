@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace Library - Book Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <div class="win98-window main-window catalog-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/document.png" alt="">Peace_Library - Catalog.exe</span>
+        <div class="title-controls">
+          <span>_</span><span>□</span><span>X</span>
+        </div>
+      </header>
+
+      <nav class="nav-tabs">
+        <a href="index.html">HOMEPAGE</a>
+        <a href="catalog.html" class="active">BOOK CATALOG</a>
+        <a href="service.html">SERVICE - SIGN IN</a>
+      </nav>
+
+      <div class="address-bar">
+        <span>Address:</span>
+        <div class="win98-sunken address-input">C:\Peace_Library\Book_Collection\</div>
+      </div>
+
+      <main class="window-body">
+        <div class="explorer-grid">
+          <!-- Left Category Sidebar -->
+          <div class="win98-sunken category-panel">
+            <h3>Category:</h3>
+            <ul class="category-list">
+              <li><button class="category-button active" type="button" data-category="all" aria-pressed="true"><img src="img/folder.png" alt="">All</button></li>
+              <li><button class="category-button" type="button" data-category="fiction" aria-pressed="false"><img src="img/folder.png" alt="">Fiction</button></li>
+              <li><button class="category-button" type="button" data-category="history" aria-pressed="false"><img src="img/folder.png" alt="">History</button></li>
+              <li><button class="category-button" type="button" data-category="technology" aria-pressed="false"><img src="img/folder.png" alt="">Technology</button></li>
+              <li><button class="category-button" type="button" data-category="science" aria-pressed="false"><img src="img/folder.png" alt="">Science</button></li>
+            </ul>
+          </div>
+
+          <!-- Right Book Table -->
+          <div class="win98-sunken table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cover</th>
+                  <th>Title</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-category="fiction">
+                  <td>
+                    <a href="service.html">
+                      <img src="INSEARCHOFLOSTTIME.jpg"
+                           alt="In Search of Lost Time Book Cover" class="book-cover">
+                    </a>
+                  </td>
+                  <td><strong>In Search of Lost Time</strong></td>
+                  <td class="status-active">Active</td>
+                </tr>
+                <tr data-category="fiction">
+                  <td>
+                    <a href="service.html">
+                      <img src="ODYSSEY.jpg"
+                           alt="The Odyssey Book Cover" class="book-cover">
+                    </a>
+                  </td>
+                  <td><strong>The Odyssey</strong></td>
+                  <td class="status-active">Active</td>
+                </tr>
+                <tr data-category="fiction">
+                  <td>
+                    <a href="service.html">
+                      <img src="DONQUIXOTE.jpg"
+                           alt="Don Quixote Book Cover" class="book-cover">
+                    </a>
+                  </td>
+                  <td><strong>Don Quixote</strong></td>
+                  <td class="status-active">Active</td>
+                </tr>
+                <tr data-category="fiction">
+                  <td>
+                    <a href="service.html">
+                      <img src="CRIMEANDPUNISHMENT.png"
+                           alt="Crime and Punishment Book Cover" class="book-cover">
+                    </a>
+                  </td>
+                  <td><strong>Crime and Punishment</strong></td>
+                  <td class="status-active">Active</td>
+                </tr>
+                <tr class="empty-catalog-row" hidden>
+                  <td colspan="3">No books found in this category.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+
+      <footer class="status-bar">
+        <span id="object-count" aria-live="polite">4 Objects Found</span>
+        <span>Size: 100 MB</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Clippy Assistant -->
+  <a class="clippy-assistant" href="clippy.html" aria-label="Open Clippy assistant">
+    <img src="clippy.jpe" alt="Clippy Assistant">
+  </a>
+
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">Peace_Library - Catalog.exe</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+
+  <script src="window-controls.js"></script>
+  <script src="catalog-filter.js"></script>
+</body>
+</html>

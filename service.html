@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peace Library - Service & Sign In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="desktop-icons">
+    <a href="computer.html" class="desktop-icon"><img src="img/computer.png" alt="">My Computer</a>
+    <a href="browser.html" class="desktop-icon"><img src="img/internet.png" alt="">Browse Internet</a>
+    <a href="index.html" class="desktop-icon"><img src="img/peace-library.png" alt="">Peace Library</a>
+  </aside>
+
+  <div class="workspace">
+    <!-- Main Service Window -->
+    <div class="win98-window main-window service-window">
+      <header class="title-bar">
+        <span><img class="titlebar-icon" src="img/computer.png" alt="">Peace_Library - Service.exe</span>
+        <div class="title-controls">
+          <span>_</span><span>□</span><span>X</span>
+        </div>
+      </header>
+
+      <nav class="nav-tabs">
+        <a href="index.html">HOMEPAGE</a>
+        <a href="catalog.html">BOOK CATALOG</a>
+        <a href="service.html" class="active">SERVICE - SIGN IN</a>
+      </nav>
+
+      <main class="window-body">
+        <div class="service-layout">
+          <!-- Left Box: Computer / Book -->
+          <div class="service-left-box">
+            <div class="service-illustration" role="img" aria-label="Retro computer with a library book">
+              <div class="illustration-screen"><img src="img/window.png" alt=""></div>
+              <div class="illustration-base"></div>
+            </div>
+            <h3>Computer / Book</h3>
+            <p>Registration Step 1/1</p>
+          </div>
+
+          <!-- Right Box: Registration Form -->
+          <div class="service-right-card">
+            <h2>Registration Form</h2>
+            <p class="subtitle">Please fill in your data below for making a Member Card or Borrowing a Book</p>
+
+            <form action="index.html" method="get">
+              <div class="form-row">
+                <label for="name">Name :</label>
+                <input type="text" id="name" name="name" class="win98-sunken" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-row">
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" class="win98-sunken" placeholder="Enter your email" required>
+              </div>
+
+              <div class="form-row">
+                <label for="type">Type :</label>
+                <select id="type" name="type" class="win98-sunken" required>
+                  <option value="register">Register Member</option>
+                  <option value="borrow">Borrow a Book</option>
+                </select>
+              </div>
+
+              <div class="finish-row">
+                <button type="reset" class="win98-btn">Reset</button>
+                <button type="submit" class="win98-btn">Finish &gt;</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+
+      <footer class="status-bar">
+        <span>Status: <strong>Ready</strong></span>
+        <span>Step 1 of 1</span>
+      </footer>
+    </div>
+
+    <!-- Notepad Window: Code of Conduct -->
+    <div class="win98-window notepad-window">
+      <div class="title-bar">
+        <span><img class="titlebar-icon" src="img/document.png" alt="">Code of Conduct</span>
+        <div class="title-controls"><span>_</span><span>□</span><span>X</span></div>
+      </div>
+      <div class="notepad-menu">
+        <span><u>F</u>ile</span>
+        <span><u>E</u>dit</span>
+        <span><u>V</u>iew</span>
+        <span><u>H</u>elp</span>
+      </div>
+      <div class="win98-sunken notepad-body">
+        <ul>
+          <li>Lending maximal 2 books during 7 days.</li>
+          <li>Required Identity/Student Card when take.</li>
+          <li>Delaying on Return will get daily punishment.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clippy Assistant -->
+  <a class="clippy-assistant" href="clippy.html" aria-label="Open Clippy assistant">
+    <img src="clippy.jpe" alt="Clippy Assistant">
+  </a>
+
+  <!-- Bottom Taskbar -->
+  <div class="taskbar">
+    <div class="taskbar-left">
+      <a href="index.html" class="win98-btn start-btn"><img src="img/windows-start.png" alt=""> Start</a>
+      <div class="task-tab">Peace_Library - Service.exe</div>
+      <div class="task-tab">Code of Conduct.txt</div>
+    </div>
+    <time class="clock-tray" id="system-clock"></time>
+  </div>
+
+  <script src="window-controls.js"></script>
+</body>
+</html>
