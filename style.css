@@ -738,6 +738,54 @@ td {
   padding-left: 22px;
 }
 
+.system-error-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #000080;
+  color: #fff;
+  font: 16px/1.6 "Courier New", monospace;
+}
+
+.system-error-screen[hidden] {
+  display: none;
+}
+
+.system-error-dialog {
+  width: min(100%, 620px);
+}
+
+.system-error-title {
+  margin: 0 0 24px;
+  padding: 2px 8px;
+  background: #c0c0c0;
+  color: #000080;
+  font-weight: bold;
+  text-align: center;
+}
+
+.system-error-dialog p {
+  margin: 0 0 16px;
+}
+
+.system-error-code {
+  font-weight: bold;
+}
+
+.system-error-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.system-error-actions .win98-btn {
+  min-width: 120px;
+}
+
 .taskbar {
   position: fixed;
   right: 0;
