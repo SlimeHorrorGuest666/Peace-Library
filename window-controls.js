@@ -124,4 +124,80 @@
     updateClock();
     window.setInterval(updateClock, 1000);
   }
+
+  const offlineScreen = document.createElement("section");
+  offlineScreen.className = "system-error-screen";
+  offlineScreen.hidden = true;
+  offlineScreen.setAttribute("role", "alertdialog");
+  offlineScreen.setAttribute("aria-modal", "true");
+  offlineScreen.setAttribute("aria-labelledby", "system-error-title");
+  offlineScreen.setAttribute("aria-describedby", "system-error-message");
+  offlineScreen.innerHTML = `
+    <div class="system-error-dialog">
+      <h1 class="system-error-title" id="system-error-title">Windows 98x - Network Error</h1>
+      <p id="system-error-message">A connection error has occurred. The Peace Library website cannot reach the network.</p>
+      <p class="system-error-code">Error: NETWORK_UNREACHABLE</p>
+      <p>Check your Wi-Fi or network connection, then select Retry. You can also continue using pages already available on this computer.</p>
+      <div class="system-error-actions">
+        <button class="win98-btn" type="button" data-offline-action="retry">Retry</button>
+        <button class="win98-btn" type="button" data-offline-action="continue">Continue Offline</button>
+      </div>
+    </div>
+  `;
+  document.body.append(offlineScreen);
+
+  let previouslyFocusedElement = null;
+
+  const showOfflineScreen = () => {
+    if (!offlineScreen.hidden) return;
+    previouslyFocusedElement = document.activeElement;
+    offlineScreen.hidden = false;
+    offlineScreen.querySelector('[data-offline-action="retry"]').focus();
+  };
+
+  const hideOfflineScreen = () => {
+    if (offlineScreen.hidden) return;
+    offlineScreen.hidden = true;
+    if (previouslyFocusedElement && previouslyFocusedElement.isConnected) {
+      if (previouslyFocusedElement !== document.body) {
+        previouslyFocusedElement.focus();
+      } else {
+        document.activeElement.blur();
+      }
+    }
+  };
+
+  offlineScreen.addEventListener("click", (event) => {
+    const action = event.target.closest("[data-offline-action]");
+    if (!action) return;
+
+    if (action.dataset.offlineAction === "retry") {
+      window.location.reload();
+    } else {
+      hideOfflineScreen();
+    }
+  });
+
+  offlineScreen.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      hideOfflineScreen();
+      return;
+    }
+    if (event.key !== "Tab") return;
+
+    const buttons = Array.from(offlineScreen.querySelectorAll("button"));
+    const firstButton = buttons[0];
+    const lastButton = buttons[buttons.length - 1];
+    if (event.shiftKey && document.activeElement === firstButton) {
+      event.preventDefault();
+      lastButton.focus();
+    } else if (!event.shiftKey && document.activeElement === lastButton) {
+      event.preventDefault();
+      firstButton.focus();
+    }
+  });
+
+  window.addEventListener("offline", showOfflineScreen);
+  window.addEventListener("online", hideOfflineScreen);
+  if (!navigator.onLine) showOfflineScreen();
 })();
